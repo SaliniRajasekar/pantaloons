@@ -29,7 +29,7 @@ addToCart:(state, action)=>{
     localStorage.setItem("cartItem",JSON.stringify(state.cartItem))
 },
 deleteFromCart:(state,action)=>{
-    state.cartItem = state.cartItem.filter((items)=>items.id!=action.payload.id)
+    state.cartItem = state.cartItem.filter((items)=>items.id!==action.payload.id)
 
     localStorage.setItem("cartItem",JSON.stringify(state.cartItem))
 }
