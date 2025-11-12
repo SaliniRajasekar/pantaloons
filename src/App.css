@@ -1,0 +1,93 @@
+.nav-link {
+  color: #000 !important;          
+  text-decoration: none !important; 
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #1c8b73 !important;  
+}
+img{
+  width: 100%;
+}
+.card-img-top{
+  width: 300px;
+  height: 250px;
+}
+.cards{
+  width: 280px;
+  height: 120px;
+  text-align: center;
+  margin-left: 10px;
+  position: relative;
+  /* margin-top: -15px; */
+ 
+}
+.shop{
+  bottom: 10px;
+      right: 10px;
+      border-radius: 20px;
+      padding: 2px;
+      font-weight: 500;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+}
+.line{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.button{
+  position: absolute;
+        bottom: 15px;
+        left: 15px;
+        background-color: rgba(255,255,255,0.9);
+        border: none;
+        border-radius: 20px;
+        padding: 6px 16px;
+        font-weight: 500;
+        cursor: pointer;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.dresses{
+  border: 1px solid black;
+  border-radius: 50px;
+  padding: 5px;
+  width: 100px;
+}
+.brands{
+  width: 200px;
+      height: 200px;
+      border-radius: 20px;
+      display: block;
+}
+.brandlogo{
+  width: 150px;
+      height: 50px;
+      position: absolute;
+      top: 150px;   
+      right: 50px;      
+      background-color: #fff; 
+      border-radius: 8px;
+      padding: 4px 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+      z-index: 10;
+}
+.style{
+   width: 300px;
+   height: 380px;
+   border-radius: 20px;
+}
+.look{
+ width: 150px;
+ height: 60px;
+ position: absolute; 
+ top: 330px;
+ left: 153px;
+ border-radius: 20px;
+ z-index: 10;
+ padding: 4px;
+ box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
